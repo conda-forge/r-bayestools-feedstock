@@ -1,4 +1,4 @@
-{% set version = "0.3.0" %}
+{% set version = "0.5.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/BayesTools_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/BayesTools/BayesTools_{{ version }}.tar.gz
-  sha256: cec1c7cf7ad7ec39240ce98c79d427aa6e58e09ec92fe8bad15a218c6bc53942
+  sha256: 7d8311a43c8cbb14446c2dca11ce9e16daaa30aa69d989a2339b8269e0cb55f5
 
 build:
   number: 0
